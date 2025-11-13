@@ -1,0 +1,40 @@
+i ask to GPT on 13/11/25 it gives me a Idea about MindMapr. Then i ask full development lifecycle.
+
+Phase 1, 2, 3, 4, 5
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Step 1 - create folder structure and git setup
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Step 2 - Start Backend with Auth Service
+	* create a Auth Service Project
+	* add dependencies - Spring Web, Spring Boot DevTools, Spring Data JPA, MySQL Driver, Spring Security, Lombok, JWT
+	* Configure database - with datasource.url, username, password
+	* create model/User.java Entity
+	* create repository/UserRepo.java
+	* add JWT utility (dependency + config)
+	* create config/JwtUtil.java  
+	* create service/AuthService.java
+	* create controller/AuthController.java
+
+**********Testing************
+By using Postman
+
+1)	POST http://localhost:8081/api/auth/register
+	Body (JSON):
+	{
+  		"fullName": "dummy person",
+  		"email": "dummyMail@yahoo.com",
+  		"password": "123456"
+	}
+
+
+2)	POST http://localhost:8081/api/auth/login
+	Body (JSON):
+	{
+  		"email": "krishna@gmail.com",
+  		"password": "12345"
+	}
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Step 3 - 
